@@ -201,7 +201,3 @@ You can add screenshots here.
 GitHub: https://github.com/aniket8305
 
 ---
-
-## License
-
-This project is licensed under the MIT License.
