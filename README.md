@@ -1,193 +1,207 @@
-# MERN Task Manager
+# 📝 Task Manager App
 
-A MERN application for basic tasks management.
-![image](https://user-images.githubusercontent.com/86913048/227101123-f8a35258-9c21-4479-86e8-055659ab75e2.png)
+A full-stack **MERN (MongoDB, Express.js, React, Node.js)** application that helps users manage their daily tasks efficiently. The application features secure user authentication, task creation, updating, deletion, and status tracking through an intuitive interface.
 
-## Table of Contents
+---
 
-- [Features](#features)
-- [Tools and Technologies](#tools-and-technologies)
-- [Dependencies](#dependencies)
-- [Dev-dependencies](#dev-dependencies)
-- [Prerequisites](#prerequisites)
-- [Installation and setup](#installation-and-setup)
-- [Backend API](#backend-api)
-- [frontend pages](#frontend-pages)
-- [npm scripts](#npm-scripts)
-- [Useful Links](#useful-links)
-- [Contact](#contact)
+## 🚀 Features
 
-## Features
+- 🔐 User Authentication (JWT)
+- 👤 User Registration & Login
+- ➕ Create New Tasks
+- ✏️ Edit Existing Tasks
+- ✅ Mark Tasks as Completed
+- 🗑️ Delete Tasks
+- 📋 View All Personal Tasks
+- 🔒 Protected Routes
+- 🌐 MongoDB Atlas Integration
+- 📱 Responsive User Interface
 
-### User-side features
+---
 
-- Signup
-- Login
-- Logout
-- Add tasks
-- View tasks
-- Update tasks
-- Delete tasks
+## 🛠️ Tech Stack
 
-### Developer-side features
+### Frontend
+- React.js
+- CSS3
+- Axios
 
-- Toasts for success and error messages
-- Form validations in frontend and backend
-- Fully Responsive Navbar
-- Token based Authentication
-- Use of 404 page for wrong urls
-- Relevant redirects
-- Global user state using Redux
-- Custom Loaders
-- Use of layout component for pages
-- Use of theme colors
-- No external CSS files needed (made using Tailwind CSS)
-- Usage of Tooltips
-- Dynamic document titles
-- Redirect to previous page after login
-- Use of various React hooks
-- Custom hook also used (useFetch)
-- Routes protection
-- Middleware for verifying the user in backend
-- Use of different HTTP status codes for sending responses
-- Standard pratices followed
-
-## Tools and Technologies
-
-- HTML
-- CSS
-- Javascript
-- Tailwind CSS
+### Backend
 - Node.js
 - Express.js
-- React
-- Redux
-- Mongodb
 
-## Dependencies
+### Database
+- MongoDB Atlas
+- Mongoose
 
-Following are the major dependencies of the project:
+### Authentication
+- JSON Web Tokens (JWT)
+- bcrypt.js
 
-- axios
-- react
-- react-dom
-- react-redux
-- react-router-dom
-- react-toastify
-- redux
-- redux-thunk
-- bcrypt
-- cors
-- dotenv
-- express
-- jsonwebtoken
-- mongoose
+---
 
-## Dev-dependencies
+## 📂 Project Structure
 
-Following are the major dev-dependencies of the project:
+```
+Task-Manager-App
+│
+├── backend
+│   ├── controllers
+│   ├── middleware
+│   ├── models
+│   ├── routes
+│   ├── utils
+│   ├── app.js
+│   └── package.json
+│
+├── frontend
+│   ├── public
+│   ├── src
+│   └── package.json
+│
+└── README.md
+```
 
-- nodemon
-- concurrently
+---
 
-## Prerequisites
+## ⚙️ Installation
 
-- Node.js must be installed on the system.
-- You should have a MongoDB database.
-- You should have a code editor (preferred: VS Code)
+### Clone the repository
 
-## Installation and Setup
+```bash
+git clone https://github.com/aniket8305/Task-Manager-App.git
+```
 
-1. Install all the dependencies
+Navigate into the project
 
-   ```sh
-   npm run install-all
-   ```
+```bash
+cd Task-Manager-App
+```
 
-2. Create a file named ".env" inside the backend folder. Add data from .env.example file and substitute your credentials there.
+---
 
-3. Start the application
+## Install Dependencies
 
-   ```sh
-   npm run dev
-   ```
+### Backend
 
-4. Go to http://localhost:3000
+```bash
+cd backend
+npm install
+```
 
-## Backend API
+### Frontend
 
-<pre>
-- POST     /api/auth/signup
-- POST     /api/auth/login
-- GET      /api/tasks
-- GET      /api/tasks/:taskId
-- POST     /api/tasks
-- PUT      /api/tasks/:taskId
-- DELETE   /api/tasks/:taskId
-- GET      /api/profile
-</pre>
+```bash
+cd ../frontend
+npm install
+```
 
-## Frontend pages
+---
 
-<pre>
-- /                 Home Screen (Public home page for guests and private dashboard (tasks) for logged-in users)
-- /signup           Signup page
-- /login            Login page
-- /tasks/add        Add new task
-- /tasks/:taskId    Edit a task
-</pre>
+## Environment Variables
 
-## npm scripts
+Create a `.env` file inside the `backend` folder.
 
-At root:
+Example:
 
-- `npm run dev`: Starts both backend and frontend
-- `npm run dev-server`: Starts only backend
-- `npm run dev-client`: Starts only frontend
-- `npm run install-all`: Installs all dependencies and dev-dependencies required at root, at frontend and at backend.
+```env
+PORT=5000
+MONGODB_URL=your_mongodb_connection_string
+ACCESS_TOKEN_SECRET=your_secret_key
+```
 
-Inside frontend folder:
+---
 
-- `npm start`: Starts frontend in development mode
-- `npm run build`: Builds the frontend for production to the build folder
-- `npm test`: Launches the test runner in the interactive watch mode
-- `npm run eject`: This will remove the single build dependency from the frontend.
+## Running the Application
 
-Inside backend folder:
+### Start Backend
 
-- `npm run dev`: Starts backend using nodemon.
-- `npm start`: Starts backend without nodemon.
+```bash
+cd backend
+npm run dev
+```
 
-## Useful Links
+### Start Frontend
 
-- This project
+```bash
+cd frontend
+npm start
+```
 
-  - Github Repo: https://github.com/aayush301/MERN-task-manager
+The application will be available at:
 
-- Official Docs
+```
+Frontend : http://localhost:3000
+Backend  : http://localhost:5000
+```
 
-  - Reactjs docs: https://reactjs.org/docs/getting-started.html
-  - npmjs docs: https://docs.npmjs.com/
-  - Mongodb docs: https://docs.mongodb.com/manual/introduction/
-  - Github docs: https://docs.github.com/en/get-started/quickstart/hello-world
+---
 
-- Youtube tutorials
+## Screenshots
 
-  - Expressjs: https://youtu.be/L72fhGm1tfE
-  - React: https://youtu.be/EHTWMpD6S_0
-  - Redux: https://youtu.be/1oU_YGhT7ck
+You can add screenshots here.
 
-- Download links
+### Login
 
-  - Nodejs download: https://nodejs.org/
-  - VS Code download: https://code.visualstudio.com/
+```
+/screenshots/login.png
+```
 
-- Cheatsheets
-  - Git cheatsheet: https://education.github.com/git-cheat-sheet-education.pdf
-  - VS Code keyboard shortcuts: https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf
-  - CSS Selectors Cheatsheet: https://frontend30.com/css-selectors-cheatsheet/
+### Dashboard
 
-## Contact
+```
+/screenshots/dashboard.png
+```
 
-- Email: aayush5521186@gmail.com
-- Linkedin: https://www.linkedin.com/in/aayush12/
+### Add Task
+
+```
+/screenshots/add-task.png
+```
+
+---
+
+## API Endpoints
+
+### Authentication
+
+| Method | Endpoint | Description |
+|---------|----------|-------------|
+| POST | `/user/signup` | Register a new user |
+| POST | `/user/login` | Login user |
+
+### Tasks
+
+| Method | Endpoint | Description |
+|---------|----------|-------------|
+| GET | `/task` | Get all tasks |
+| POST | `/task` | Create task |
+| PUT | `/task/:id` | Update task |
+| DELETE | `/task/:id` | Delete task |
+
+---
+
+## Future Improvements
+
+- 🔍 Search Tasks
+- 📅 Due Dates
+- 🏷️ Task Categories
+- 🌙 Dark Mode
+- 📊 Dashboard Analytics
+- 📱 Progressive Web App (PWA)
+- 📌 Task Priorities
+- 📤 Email Notifications
+
+---
+
+## Author
+
+**Aniket Sarkar**
+
+GitHub: https://github.com/aniket8305
+
+---
+
+## License
+
+This project is licensed under the MIT License.
